@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INTC Admission | Engineering Aesthetic</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="./css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;700&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body data-theme="light">
+
+<header>
+    <div class="container navbar">
+        <a href="#" class="logo">
+            <img src="./logo-itc.svg" alt="INTC" class="logo-img">
+            <span class="logo-text">Admission</span>
+        </a>
+
+        <ul class="nav-links mono">
+            <li><a href="#specialties" data-i18n="navSpec">Специальности</a></li>
+            <li><a href="#documents" data-i18n="navDoc">Документы</a></li>
+            <li><a href="#contacts" data-i18n="navContact">Контакты</a></li>
+        </ul>
+
+        <div class="nav-actions">
+            <select class="lang-select mono" onchange="changeLang(this.value)" id="langSelect">
+                <option value="ru">RU</option>
+                <option value="kz">KZ</option>
+            </select>
+            <a href="https://wa.me/77752818911" target="_blank" class="btn btn-primary mono" data-i18n="btnContact">Связаться</a>
+        </div>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="hero-blueprint-overlay"></div>
+    <div class="container hero-content">
+        <div class="hero-text-block reveal">
+            <div class="kicker-chips">
+                <div class="kicker-chip mono"><span class="live-dot"></span> <span data-i18n="kickerGrants">Гранты 2026</span></div>
+                <div class="kicker-chip mono" data-i18n="kickerTech">ENGINEERING_IT</div>
+            </div>
+
+            <h1><span data-i18n="heroTitle1">Инженерное</span><br><span class="highlight" data-i18n="heroTitle2">образование</span></h1>
+
+            <p class="hero-text" data-i18n="heroDesc">
+                Приемная кампания INTC. Построй карьеру в технологиях. Строгие стандарты, чистый код, востребованные навыки.
+            </p>
+
+            <div class="hero-cta">
+                <a href="#specialties" class="btn btn-primary mono" data-i18n="btnPath">Выбрать профиль</a>
+                <a href="#documents" class="btn btn-outline mono" data-i18n="btnDoc">Документы</a>
+            </div>
+        </div>
+
+        <div class="hero-terminal reveal with-crosshair">
+            <span class="doc-crosshair dc-tl">+</span><span class="doc-crosshair dc-tr">+</span>
+            <span class="doc-crosshair dc-bl">+</span><span class="doc-crosshair dc-br">+</span>
+
+            <div class="ht-header">
+                <div class="term-dots">
+                    <div class="tdot red"></div>
+                    <div class="tdot yellow"></div>
+                    <div class="tdot green"></div>
+                </div>
+                <div class="term-title">~/intc/init_career.sh</div>
+            </div>
+            <div class="ht-body" id="hero-typewriter">
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="features">
+    <div class="container grid-3">
+        <div class="feature-box reveal">
+            <div class="mono num">01_</div>
+            <h3 data-i18n="feat1Title">Без ЕНТ</h3>
+            <p data-i18n="feat1Desc">Зачисление по среднему баллу аттестата и профильному собеседованию.</p>
+        </div>
+        <div class="feature-box reveal" style="transition-delay: 100ms;">
+            <div class="mono num">02_</div>
+            <h3 data-i18n="feat2Title">Гос. диплом</h3>
+            <p data-i18n="feat2Desc">Официальный документ, подтверждающий квалификацию специалиста.</p>
+        </div>
+        <div class="feature-box reveal" style="transition-delay: 200ms;">
+            <div class="mono num">03_</div>
+            <h3 data-i18n="feat3Title">Практика в IT</h3>
+            <p data-i18n="feat3Desc">Дуальное обучение и стажировки у партнеров колледжа с первого курса.</p>
+        </div>
+    </div>
+</section>
+
+<section id="specialties" class="specialties">
+    <div class="container">
+        <h2 class="section-title reveal"><span data-i18n="specTitle1">Выбор</span> <span data-i18n="specTitle2">профиля</span></h2>
+
+        <div class="grid-2x2">
+            <div class="spec-card reveal with-crosshair">
+                <span class="crosshair ch-tl">+</span><span class="crosshair ch-tr">+</span>
+                <span class="crosshair ch-bl">+</span><span class="crosshair ch-br">+</span>
+
+                <div class="spec-header-row mono">
+                    <span class="spec-code">06120100</span>
+                    <span class="spec-tag">SYS_ADMIN</span>
+                </div>
+                <h3 data-i18n="spec1Title">Вычислительная техника и информационные сети</h3>
+                <ul class="qual-list mono">
+                    <li><span data-i18n="spec1Q1">4S06120103 — Техник по администрированию базы данных</span></li>
+                </ul>
+            </div>
+
+            <div class="spec-card reveal with-crosshair" style="transition-delay: 100ms;">
+                <span class="crosshair ch-tl">+</span><span class="crosshair ch-tr">+</span>
+                <span class="crosshair ch-bl">+</span><span class="crosshair ch-br">+</span>
+
+                <div class="spec-header-row mono">
+                    <span class="spec-code">06120200</span>
+                    <span class="spec-tag">CYBER_SEC</span>
+                </div>
+                <h3 data-i18n="spec2Title">Системы информационной безопасности</h3>
+                <ul class="qual-list mono">
+                    <li><span data-i18n="spec2Q1">4S06120202 — Техник информационной безопастности</span></li>
+                </ul>
+            </div>
+
+            <div class="spec-card reveal with-crosshair">
+                <span class="crosshair ch-tl">+</span><span class="crosshair ch-tr">+</span>
+                <span class="crosshair ch-bl">+</span><span class="crosshair ch-br">+</span>
+
+                <div class="spec-header-row mono">
+                    <span class="spec-code">06130100</span>
+                    <span class="spec-tag">SOFTWARE</span>
+                </div>
+                <h3 data-i18n="spec3Title">Программное обеспечение (по видам)</h3>
+                <ul class="qual-list mono">
+                    <li><span data-i18n="spec3Q1">3W06130102 — «Web-дизайнер»</span></li>
+                    <li><span data-i18n="spec3Q2">4S06130103 — «Разработчик программного обеспечения»</span></li>
+                    <li><span data-i18n="spec3Q3">4S06130105 — «Техник информационных систем»</span></li>
+                </ul>
+            </div>
+
+            <div class="spec-card reveal with-crosshair" style="transition-delay: 100ms;">
+                <span class="crosshair ch-tl">+</span><span class="crosshair ch-tr">+</span>
+                <span class="crosshair ch-bl">+</span><span class="crosshair ch-br">+</span>
+
+                <div class="spec-header-row mono">
+                    <span class="spec-code">07140100</span>
+                    <span class="spec-tag">ROBOTICS</span>
+                </div>
+                <h3 data-i18n="spec4Title">Автоматизация и управление технологическими процессами</h3>
+                <ul class="qual-list mono">
+                    <li><span data-i18n="spec4Q1">4S07140102 — Техник-электромеханик</span></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="documents" class="documents">
+    <div class="container relative">
+        <h2 class="section-title reveal"><span data-i18n="docTitle1">Пакет</span> <span data-i18n="docTitle2">документов</span></h2>
+
+        <div class="terminal-container reveal with-crosshair" id="terminal-container">
+            <span class="doc-crosshair dc-tl">+</span><span class="doc-crosshair dc-tr">+</span>
+            <span class="doc-crosshair dc-bl">+</span><span class="doc-crosshair dc-br">+</span>
+
+            <div class="term-header">
+                <div class="term-dots">
+                    <div class="tdot red"></div>
+                    <div class="tdot yellow"></div>
+                    <div class="tdot green"></div>
+                </div>
+                <div class="term-title">~/intc/admission/docs.sh</div>
+            </div>
+
+            <div class="term-body" id="doc-typewriter-target">
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="contacts" class="contacts">
+    <div class="container">
+        <h2 class="section-title reveal"><span data-i18n="contactTitle1">Приемная</span> <span data-i18n="contactTitle2">комиссия</span></h2>
+
+        <div class="contact-content reveal">
+            <div>
+                <ul class="contact-list">
+                    <li class="c-item">
+                        <span class="c-label mono">LOC_</span>
+                        <span class="c-value">050040 г. Алматы, пр. Абая 52г</span>
+                    </li>
+                    <li class="c-item">
+                        <span class="c-label mono">WEB_</span>
+                        <a href="https://intc.kz" target="_blank" class="c-value">intc.kz</a>
+                    </li>
+                    <li class="c-item">
+                        <span class="c-label mono">TEL_</span>
+                        <a href="tel:+77752818911" class="c-value">+7 775 281 89 11</a>
+                    </li>
+                    <li class="c-item">
+                        <span class="c-label mono">IG__</span>
+                        <a href="https://instagram.com/it_college_almaty" target="_blank" class="c-value">@it_college_almaty</a>
+                    </li>
+                    <li class="c-item">
+                        <span class="c-label mono">MAIL</span>
+                        <a href="mailto:info@intc.kz" class="c-value">info@intc.kz</a>
+                    </li>
+                </ul>
+
+                <div class="contact-buttons">
+                    <a href="https://wa.me/77752818911" target="_blank" class="btn btn-wa-tech mono">
+                        <i class="fa-brands fa-whatsapp" style="font-size: 20px;"></i> <span data-i18n="contactWa">Написать в WhatsApp</span>
+                    </a>
+
+                    <a href="https://go.2gis.com/edUu3" target="_blank" class="btn btn-2gis mono">
+                        <i class="fa-solid fa-map-location-dot" style="font-size: 20px;"></i> <span data-i18n="btn2gis">Открыть в 2GIS</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="map-box with-crosshair">
+                <span class="crosshair ch-tl">+</span><span class="crosshair ch-tr">+</span>
+                <span class="crosshair ch-bl">+</span><span class="crosshair ch-br">+</span>
+                <script type="text/javascript" charset="utf-8" async
+                        src="https://api-maps.yandex.ru/services/constructor/1.0/js/?um=constructor%3A858f80e3d1837f08a073b06e44c0245a3e429ec107a662fa599c6d3c185e3104&amp;width=100%25&amp;height=506&amp;lang=ru_RU&amp;scroll=false">
+                </script>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container mono">
+        <div class="footer-logo heading-font">INTC Admission</div>
+        <p class="footer-text">// <span data-i18n="footerText">Идет набор</span> 2026_</p>
+    </div>
+</footer>
+
+<button class="theme-toggle-fixed" onclick="toggleTheme()" id="theme-toggle" aria-label="Toggle Theme">
+    <i class="fa-solid fa-moon"></i>
+</button>
+<a href="https://wa.me/77752818911" target="_blank" class="contact-toggle-fixed" aria-label="Contact">
+    <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<script src="./js/script.js"></script>
+</body>
+</html>
